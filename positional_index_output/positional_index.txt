@@ -1,0 +1,97 @@
+< angels
+doc7: 0;
+doc8: 0;
+doc9: 0;
+>
+
+< antony
+doc1: 0;
+doc2: 0;
+doc6: 0;
+>
+
+< brutus
+doc1: 1;
+doc2: 1;
+doc4: 0;
+>
+
+< caeser
+doc1: 2;
+doc2: 2;
+doc4: 1;
+doc5: 0;
+doc6: 1;
+>
+
+< calpurnia
+doc2: 3;
+>
+
+< cleopatra
+doc1: 3;
+>
+
+< fear
+doc7: 2;
+doc8: 2;
+doc10: 1;
+>
+
+< fools
+doc7: 1;
+doc8: 1;
+doc9: 1;
+doc10: 0;
+>
+
+< in
+doc7: 3;
+doc8: 3;
+doc9: 2;
+doc10: 2;
+>
+
+< mercy
+doc1: 4;
+doc3: 0;
+doc4: 2;
+doc5: 1;
+doc6: 2;
+>
+
+< rush
+doc7: 4;
+doc8: 4;
+doc9: 3;
+doc10: 3;
+>
+
+< to
+doc7: 5;
+doc8: 5;
+doc9: 4;
+doc10: 4;
+>
+
+< tread
+doc7: 6;
+doc8: 6;
+doc9: 5;
+doc10: 5;
+>
+
+< where
+doc7: 7;
+doc8: 7;
+doc9: 6;
+doc10: 6;
+>
+
+< worser
+doc1: 5;
+doc3: 1;
+doc4: 3;
+doc5: 2;
+>
+
